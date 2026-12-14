@@ -1,281 +1,5 @@
 {
   "items": {
-    "7f60926f99ce": {
-      "url": "https://www.infoq.cn/article/8La5gsJVOOF5BvFiLAUF",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "7d53aa171cd3": {
-      "url": "https://www.theverge.com/news/1010365/shopify-opens-its-catalog-up-to-more-ai-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "1adabc48a9b5": {
-      "url": "https://news.ycombinator.com/item?id=50059096",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "7428c8c01048": {
-      "url": "https://www.oschina.net/news/502996/anthropic-distillation-defenses",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "026c8f3c2d1b": {
-      "url": "https://github.com/bherbruck/solidcraft",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "aba8264d5bfb": {
-      "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "fa62252a9514": {
-      "url": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "cd2c1d532cda": {
-      "url": "https://arxiv.org/abs/2610.13928",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "a9a5271db269": {
-      "url": "https://www.leiphone.com/category/industrynews/GalDeSPl8orEfNoI.html",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "6f6936bb4445": {
-      "url": "https://blog.character.ai/an-update-on-character-ai",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "71d538a86b20": {
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "f4731f09fee6": {
-      "url": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "7a57b8d451ab": {
-      "url": "https://www.ithome.com/1/012/704.htm",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "a485c591ac9f": {
-      "url": "https://www.leiphone.com/category/industrynews/jX1ndNxDJ94n6bUu.html",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "1295930b83ec": {
-      "url": "https://www.oschina.net/news/502978/linus-torvalds-used-claude-code",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "3cf7b5437647": {
-      "url": "https://www.oschina.net/news/502990/ai-coding-agents-generate-more-code-but-not-more-software",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "bbdccdd44516": {
-      "url": "https://www.langchain.com/blog/deep-agents-deploy-an-open-alternative-to-claude-managed-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "bc13c2da2825": {
-      "url": "https://www.oschina.net/news/502995/meta-ai-muse-wonder",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "9463a9622e16": {
-      "url": "https://parsimony.lasu.dev/",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "d4dd8fdaf2e2": {
-      "url": "https://www.langchain.com/blog/building-long-running-agents-with-scaledown-and-deep-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-14"
-    },
-    "86dc4a539ade": {
-      "url": "https://www.qbitai.com/2026/10/503093.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "bfb0e185eb2b": {
-      "url": "https://www.ithome.com/1/012/642.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "c0ced930062c": {
-      "url": "https://www.ithome.com/1/012/736.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "490895ecee04": {
-      "url": "https://www.leiphone.com/category/industrynews/geJK2UpprDrFwEMI.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "c1a32cf8531b": {
-      "url": "https://www.infoq.cn/article/p2TobACROBC8UBPlRKXx",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "ddfd03145821": {
-      "url": "https://www.qbitai.com/2026/10/502767.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "709825a3c0bc": {
-      "url": "https://www.okx.com/zh-hans/orbit/insight/89921814588096",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "9c5f0caccf3b": {
-      "url": "https://www.36kr.com/newsflashes/4025101467160449",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "f08b6d0dd926": {
-      "url": "https://www.tmtpost.com/8167674.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-14"
-    },
-    "4cc5eabf882d": {
-      "url": "https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "a24580a0a838": {
-      "url": "https://techcrunch.com/2026/10/13/google-play-now-supports-private-vibe-coded-apps-built-just-for-you",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "eef3f7c6c1b8": {
-      "url": "https://www.firefox.com/en-US/enterprise",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "df627f245e81": {
-      "url": "https://www.bleepingcomputer.com/news/security/ledger-confirms-hardware-wallet-spy-implant-behind-crypto-thefts",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "e37f51eca02d": {
-      "url": "https://www.theverge.com/tech/1010619/apple-music-new-icon-ios-27-beta",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "b0955720a67f": {
-      "url": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "f0b22317a1cc": {
-      "url": "https://arstechnica.com/apple/2026/10/apple-homeview-smart-home-hub-opens-for-preorders-at-299",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "5f62a15c7e70": {
-      "url": "https://www.oschina.net/news/503003",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "23d9079a8f65": {
-      "url": "https://github.com/rust-lang/rust/issues/164250",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "cacaa0f7ca84": {
-      "url": "https://www.tomshardware.com/tech-industry/cryptocurrency/store-bought-hardware-crypto-wallets-had-secret-chips-installed-that-enabled-stealing-crypto-recovery-phrases-usd93-million-and-counting-stolen-thanks-to-implanted-esim-and-lte-modules-in-ledger-wallets",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "f5ec13307c82": {
-      "url": "https://blog.thunderbird.net/2026/10/thunderbird-for-ios-a-first-look-at-the-native-iphone-email-app-in-development",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "98ba3395635d": {
-      "url": "https://techcrunch.com/2026/10/13/justice-department-says-north-koreans-have-infiltrated-dozens-of-u-s-companies",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "bf78b47f9e5b": {
-      "url": "https://eg2.haku.sh/",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "753612589b56": {
-      "url": "https://machinelearning.apple.com/research/distributed-gpu-cloud",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "0c33a5701fc8": {
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "4e224b7d9122": {
-      "url": "https://www.infoq.cn/article/Jf88XAvrK0zmBj2Ud2OD",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
-    "575c02ab76cb": {
-      "url": "https://github.com/maharshi365/deslop",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-14"
-    },
     "55ca0498d278": {
       "url": "https://arxiv.org/abs/2604.14228",
       "title": "",
@@ -14585,9 +14309,225 @@
       "title": "",
       "topic": "global-tech",
       "date": "2026-12-13"
+    },
+    "9a822328ea59": {
+      "url": "https://www.ithome.com/1/041/280.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "102354799938": {
+      "url": "https://vurt.org/articles/leaving-canonical",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "f0acfcae8b17": {
+      "url": "https://runtimewire.com/article/dropbear-ssh-ecdsa-timing-leak-cve-2026-146431",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "fd3feaf82e1e": {
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "b5694c3bcb2f": {
+      "url": "https://github.com/safe-c-project/safe-c",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "e7b55686a90d": {
+      "url": "https://www.ithome.com/1/041/382.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "7496eafd273e": {
+      "url": "https://github.com/rokartur/rscode",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "b4ae82241da4": {
+      "url": "https://gravitylinux.org/blog/m4-release",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "3ea61bd928ef": {
+      "url": "https://www.ithome.com/1/041/290.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "aa529d6298da": {
+      "url": "https://github.com/mkj/dropbear/blob/master/CHANGES",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "bd447e98d5bc": {
+      "url": "https://www.ithome.com/1/041/262.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "144fcdaa6894": {
+      "url": "https://jyn.dev/rust-needs-to-decentralize",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "b98ea531dab8": {
+      "url": "https://github.com/physiclaw/PhysiClaw",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-14"
+    },
+    "4edfd73f235e": {
+      "url": "https://interoperable-context.org/en/letter",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "f06e1ff20bb6": {
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "1d42a02b01c2": {
+      "url": "https://www.ithome.com/1/041/389.htm",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "0af98d7e294e": {
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "d642fd7e95a4": {
+      "url": "https://x.com/danshipper/status/2131880392089075846",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "700bc2e389af": {
+      "url": "https://www.oschina.net/news/504262",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "752315b7215e": {
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "a046690de5b0": {
+      "url": "https://www.ithome.com/1/041/275.htm",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "0d5232781e70": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "cd1e198019c9": {
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "5a69b272863b": {
+      "url": "https://www.oschina.net/news/504242",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "d2d39b36964e": {
+      "url": "https://www.oschina.net/news/504278",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "1271b5e8ff96": {
+      "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "22b170105518": {
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-14"
+    },
+    "72752c480eaf": {
+      "url": "https://www.ithome.com/1/041/361.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "67dead899bf8": {
+      "url": "https://www.ithome.com/1/041/351.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "3b28aeac08e1": {
+      "url": "https://www.leiphone.com/category/industrynews/kM16be2KGkCaqXrP.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "dcadd9b379a4": {
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "2d4eef62bdc5": {
+      "url": "https://www.tmtpost.com/8238829.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "daef161820e7": {
+      "url": "https://www.ithome.com/1/041/277.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "fa60ab7eeef3": {
+      "url": "https://www.36kr.com/newsflashes/4111402044999169",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "c322d2327044": {
+      "url": "https://www.ithome.com/1/041/287.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
+    },
+    "a73c426fd0d6": {
+      "url": "https://www.tmtpost.com/8238721.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-14"
     }
   },
-  "updated": "2026-12-13 11:14",
+  "updated": "2026-12-14 11:11",
   "file_hashes": {
     "china-tech/2026-05-20": "32f8dcbd60de16ca",
     "global-tech/2026-05-20": "c26133bf7aa7c02a",
@@ -15245,6 +15185,9 @@
     "global-tech/2026-12-12": "05047b7407109ce6",
     "ai-agent/2026-12-13": "d8b1ce952074dea5",
     "china-tech/2026-12-13": "251f9cbe60381ca4",
-    "global-tech/2026-12-13": "663d71bc6af4e3c9"
+    "global-tech/2026-12-13": "663d71bc6af4e3c9",
+    "global-tech/2026-12-14": "0db3d1c02f2510f8",
+    "ai-agent/2026-12-14": "05f406b90729b5f2",
+    "china-tech/2026-12-14": "1d8a47e1a3b1d678"
   }
 }
