@@ -1,269 +1,5 @@
 {
   "items": {
-    "55ca0498d278": {
-      "url": "https://arxiv.org/abs/2604.14228",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "60a185e58e9c": {
-      "url": "https://arxiv.org/abs/2610.14334",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "cc255c7fefa7": {
-      "url": "https://arxiv.org/abs/2610.17418",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "c69074b31afc": {
-      "url": "https://developers.cloudflare.com/changelog/post/2026-10-12-opencode-harness",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "1729cb373638": {
-      "url": "https://www.oschina.net/news/502993/z-ai-glm-legal",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "2fbefb3597f6": {
-      "url": "https://www.oschina.net/news/503023",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "12947239bfd2": {
-      "url": "https://www.langchain.com/blog/common-questions-about-agent-evals",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "a4befa7faaa4": {
-      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "bf6d323f46b9": {
-      "url": "https://www.langchain.com/blog/how-orange-business-built-live-intelligence-on-langchain-and-langsmith",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "f89a6e54af03": {
-      "url": "https://arxiv.org/abs/2610.17724",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "89e1f4bc8811": {
-      "url": "https://www.augmentedswe.com/p/whats-new-in-opencode-2",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "e45ca9ae6c03": {
-      "url": "https://www.langchain.com/blog/agent-traces-ai-search-langsmith",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "6a667aa33713": {
-      "url": "https://www.langchain.com/blog/our-docs-test-themselves",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "a5fdb76aa72c": {
-      "url": "https://arxiv.org/abs/2610.14115",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "6aeea3e60cd8": {
-      "url": "https://www.oschina.net/news/503031/opencode-2-0",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-15"
-    },
-    "cc6a267bad99": {
-      "url": "https://www.infoq.cn/article/QdPWpubQFmegrsH9UZFC",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "3a45e61a4521": {
-      "url": "https://www.qbitai.com/2026/10/503165.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "b1dccf6c7f3f": {
-      "url": "https://www.qbitai.com/2026/10/503244.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "6bc26db07d25": {
-      "url": "https://www.ithome.com/1/013/240.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "f10003d22c41": {
-      "url": "https://www.ithome.com/1/013/246.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "91574f69d8ca": {
-      "url": "https://www.ithome.com/1/013/167.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "c220aac346f5": {
-      "url": "https://www.ithome.com/1/013/208.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "23e6849f2aa6": {
-      "url": "https://www.leiphone.com/category/industrynews/sDAmOLZ58Kpz8ZlD.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "60ffdb80fb3b": {
-      "url": "https://www.ithome.com/1/013/199.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "2b7b4901d0e0": {
-      "url": "https://www.qbitai.com/2026/10/503173.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "5db777c62318": {
-      "url": "https://www.infoq.cn/article/kvzkXDXpKOXILlfirftW",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "5a0e61a5451b": {
-      "url": "https://www.ithome.com/1/013/189.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "5e31256912d9": {
-      "url": "https://www.leiphone.com/category/industrynews/f1Qk7Zv1CTpAQhYX.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "01f9a7d82885": {
-      "url": "https://www.leiphone.com/category/industrynews/7m8YMd1LU7x6aDvM.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-15"
-    },
-    "28bcb8b9ae3f": {
-      "url": "https://www.ithome.com/1/013/188.htm",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "e9a12be4eaa4": {
-      "url": "https://github.blog/engineering/architecture-optimization/from-2500-requests-to-24-rebuilding-star-history-without-the-stargazers",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "0deb2fc30712": {
-      "url": "https://github.com/timescale/pg_vectorsearch",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "88297363fbc7": {
-      "url": "https://blog.cloudflare.com/hyperdrive-mysql",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "64998f193be7": {
-      "url": "https://oxide.computer/blog/voxel-labs",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "b30f85e92c18": {
-      "url": "https://arstechnica.com/security/2026/10/fridge-hack-costing-millions-and-sparking-fires-stemmed-from-poor-security",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "1786b4e2e6b8": {
-      "url": "https://www.theverge.com/tech/1011487/microsoft-scam-messages-marketplace-takedown",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "01adaf1d0723": {
-      "url": "https://www.infoq.cn/article/fycaxN0NvWHBq6B7d3zY",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "f30ad1809224": {
-      "url": "https://aws.amazon.com/blogs/aws/amazon-s3-vercel-marketplace-v0",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "479cd268aeed": {
-      "url": "https://www.infoq.cn/article/f4DRCDXjQuOjpK4TXt6K",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "cc855e7374dd": {
-      "url": "https://anoma.ly/notes/opencode-2-0",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "c2c80bdc967a": {
-      "url": "https://github.com/Arunjay4213/mosh-rs",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "1c5725fb2d02": {
-      "url": "https://blog.cloudflare.com/d1-control-plane",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "8f4f9a3e82b7": {
-      "url": "https://go.dev/blog/http-connection-reuse",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
-    "5bd0fe3ec5c8": {
-      "url": "https://www.ithome.com/1/013/254.htm",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-15"
-    },
     "7304d8ed48f5": {
       "url": "https://www.leiphone.com/category/zaobao/VMod1gHtw3lRoiXd.html",
       "title": "",
@@ -14525,9 +14261,297 @@
       "title": "",
       "topic": "china-tech",
       "date": "2026-12-14"
+    },
+    "16f084a197ed": {
+      "url": "https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "01c7da488972": {
+      "url": "https://arxiv.org/abs/2612.17897",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "f0493d737f44": {
+      "url": "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "d6881399b1aa": {
+      "url": "https://www.oschina.net/news/504284/unreal-engine-5-9-is-now-available",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "93af852a8f65": {
+      "url": "https://arxiv.org/abs/2612.17463",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "f6cc4428eac2": {
+      "url": "https://www.oschina.net/news/504294",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "a4681101182a": {
+      "url": "https://arxiv.org/abs/2612.17637",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "7c9b919c7473": {
+      "url": "https://arxiv.org/abs/2612.18401",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "c3974ca8ccb1": {
+      "url": "https://www.oschina.net/news/504285",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "c81ed94f0f9b": {
+      "url": "https://www.langchain.com/blog/runtime-behind-production-deep-agents",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "696ca6f096e7": {
+      "url": "https://arxiv.org/abs/2612.17474",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "024320f05721": {
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "28b926b1604a": {
+      "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "c17410842b68": {
+      "url": "https://www.oschina.net/news/504295",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "17168bd12742": {
+      "url": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "389fa1cd149a": {
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-15"
+    },
+    "d9b4c57aecfd": {
+      "url": "https://www.36kr.com/newsflashes/4112872091961089",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "d0bd201af783": {
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "61bfc1ee4548": {
+      "url": "https://www.tmtpost.com/8240514.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "90aaee604249": {
+      "url": "https://www.ithome.com/1/041/916.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "f52cb2c31484": {
+      "url": "https://www.ithome.com/1/041/848.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "966da6d39382": {
+      "url": "https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "79aac4c8d37d": {
+      "url": "https://www.ithome.com/1/041/860.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "b5a210425e87": {
+      "url": "https://www.infoq.cn/article/TisUOum0V9NGDBEu0dbO",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "c8a4e38f3743": {
+      "url": "https://www.36kr.com/newsflashes/4112881159505672",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "b6a15540def1": {
+      "url": "https://www.ithome.com/1/041/919.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "e03cfc42f8f3": {
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-15"
+    },
+    "fbe9006de462": {
+      "url": "https://www.ithome.com/1/041/852.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "093d8c06c505": {
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "1655a1a0398a": {
+      "url": "https://www.infoq.cn/article/WFvGdQEGyQCVc9GmjPAY",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "abf8cb97be42": {
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "ebf1f240e618": {
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "2b806612694e": {
+      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "635dd0ce9d73": {
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "47a279a0061e": {
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "0911b3e1430d": {
+      "url": "https://www.ithome.com/1/041/862.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "75f69a3a7fb3": {
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "ba075a94688b": {
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "2baf902bba5b": {
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "2db7b9bb4e24": {
+      "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "dea33424e122": {
+      "url": "https://www.ithome.com/1/041/839.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "53ad77e5e6c8": {
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "331f98618118": {
+      "url": "https://www.ithome.com/1/041/843.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "c29c3a292f7f": {
+      "url": "https://brush.sh/",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "4a85b45cc508": {
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "96a0bef1f83c": {
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "8873161742c6": {
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
+    },
+    "eb3c17c03641": {
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-15"
     }
   },
-  "updated": "2026-12-14 11:11",
+  "updated": "2026-12-15 11:14",
   "file_hashes": {
     "china-tech/2026-05-20": "32f8dcbd60de16ca",
     "global-tech/2026-05-20": "c26133bf7aa7c02a",
@@ -15188,6 +15212,9 @@
     "global-tech/2026-12-13": "663d71bc6af4e3c9",
     "global-tech/2026-12-14": "0db3d1c02f2510f8",
     "ai-agent/2026-12-14": "05f406b90729b5f2",
-    "china-tech/2026-12-14": "1d8a47e1a3b1d678"
+    "china-tech/2026-12-14": "1d8a47e1a3b1d678",
+    "ai-agent/2026-12-15": "915a158e5851dbc0",
+    "china-tech/2026-12-15": "c2dbe3b8fe14667c",
+    "global-tech/2026-12-15": "41165668ca9daaa7"
   }
 }
