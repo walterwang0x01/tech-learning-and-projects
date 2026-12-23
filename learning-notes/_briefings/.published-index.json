@@ -1,299 +1,5 @@
 {
   "items": {
-    "014cb4d393dc": {
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "161ed74d3f86": {
-      "url": "https://www.oschina.net/news/503150/deepseek-raises-15-billion-in-challenge-to-leading-us-labs",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "7ff1db68b4b7": {
-      "url": "https://arxiv.org/abs/2610.28982",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "c2c698f63dc8": {
-      "url": "https://www.oschina.net/news/503159/claude-duet",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "27c914062166": {
-      "url": "https://www.ithome.com/1/016/811.htm",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "4a14aad21fb2": {
-      "url": "https://www.anthropic.com/research/formal-verification",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "c8f92eaa6109": {
-      "url": "https://www.oschina.net/news/503167",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "8775087d62da": {
-      "url": "https://arxiv.org/abs/2610.28667",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "4efb42cd4e8f": {
-      "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "604e49cebbf3": {
-      "url": "https://arxiv.org/abs/2610.28987",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "edc2e84442b2": {
-      "url": "https://www.36kr.com/newsflashes/4037867420586883",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "ce5c9e17f64c": {
-      "url": "https://arxiv.org/abs/2604.24920",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "0481cb18c6c6": {
-      "url": "https://www.oschina.net/news/503165",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "974e695e6f81": {
-      "url": "https://www.ithome.com/1/016/800.htm",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "dc7c3e2fac43": {
-      "url": "https://www.langchain.com/blog/langsmith-llm-gateway-runtime-controls-for-production-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "13799f34b6fd": {
-      "url": "https://arxiv.org/abs/2610.29458",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "9f13744705a6": {
-      "url": "https://arxiv.org/abs/2610.28934",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "a0af56bdd4fd": {
-      "url": "https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-23"
-    },
-    "6e588321c04c": {
-      "url": "https://www.qbitai.com/2026/10/504832.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "eda9ded701a5": {
-      "url": "https://www.ithome.com/1/016/787.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "21ca999dbddc": {
-      "url": "https://www.infoq.cn/article/ViOyxiOSP2ihxuUyg1rD",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "d6f03d8209b5": {
-      "url": "https://www.infoq.cn/article/wyGrRsTrfHM7i9MhuV5P",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "dbd90a8f99ee": {
-      "url": "https://www.36kr.com/newsflashes/4037805151507328",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "9bd3bf88a499": {
-      "url": "https://www.oschina.net/news/503162",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "d3db24d4fe05": {
-      "url": "https://www.oschina.net/news/503145",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "867513d95ad5": {
-      "url": "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "e3bcd3d9260c": {
-      "url": "https://www.36kr.com/newsflashes/4037868366156932",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "bf8e385af001": {
-      "url": "https://www.ithome.com/1/016/779.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-23"
-    },
-    "bd8de178184c": {
-      "url": "https://www.infoq.cn/article/hEHy8XHKyfwKuyIhpyFe",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "67e58665111d": {
-      "url": "https://quad9.net/news/blog/au-revoir-france",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "0bc8bb0c758a": {
-      "url": "https://www.oschina.net/news/503163/open-source-windows-reactos-finally-gets-ntfs-support",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "955a322cedc1": {
-      "url": "https://dev.to/alanwest/cloudflares-rust-typescript-tsrs-vs-tsgo-the-8x-claim-is-closer-to-3x-37o4",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "94310e7629d6": {
-      "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "a6933c1935de": {
-      "url": "https://www.oschina.net/news/503149/cloudflare-typescript-rust-port",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "35b440893457": {
-      "url": "https://techcrunch.com/2026/10/22/uber-puts-all-30000-employees-on-chatgpt-work",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "7327af0b4588": {
-      "url": "https://www.infoq.cn/article/ud4r6jvkmuKNAu9NTHxF",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "1f570223bf30": {
-      "url": "https://codeandcake.dev/posts/2026-10-22-docker-is-weird",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "80fe534cbad0": {
-      "url": "https://aws.amazon.com/blogs/aws/aws-continuum-for-code-vulnerabilities-is-now-generally-available",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "53e6faf74863": {
-      "url": "https://www.oschina.net/news/503157/watchtowr-php-cve-2026-109618-faq",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "cbf9642ad06f": {
-      "url": "https://news.ycombinator.com/item?id=50179828",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "c2c587e3742c": {
-      "url": "https://www.oschina.net/news/503132/php-cve-2026-109618-cve-2026-109619-rce",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "a29a180ffbfd": {
-      "url": "https://techcrunch.com/2026/10/22/arc-browser-sunsets-december-22-as-the-browser-company-doubles-down-on-dia",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "8bac64a41054": {
-      "url": "https://arstechnica.com/gaming/2026/10/switch-2-jailbreak-gives-hackers-new-ways-to-run-homebrew-and-mod-games",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "464df76c0972": {
-      "url": "https://www.ithome.com/1/016/780.htm",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "65a4bd3d5adb": {
-      "url": "https://arstechnica.com/security/2026/10/disgraced-emudhra-drops-out-of-tls-business-following-certificate-debacle",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "6937d159b0f1": {
-      "url": "https://arstechnica.com/information-technology/2026/10/300-tor-exit-nodes-hijacked-to-intercept-ssh-traffic-and-retrieve-plaintext-email",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "be40881c646b": {
-      "url": "https://arstechnica.com/security/2026/10/hackers-got-a-four-day-head-start-on-epic-php2shell-vulnerability",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "dd2dad0b21c1": {
-      "url": "https://www.theverge.com/gadgets/1017144/global-pc-shipments-dropped-q3-2026-ram",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
-    "fea0880079a0": {
-      "url": "https://www.infoq.cn/article/zGqDWHF8tHDtlYcImAJS",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-23"
-    },
     "ba7755129d2d": {
       "url": "https://corgi.computer/",
       "title": "",
@@ -14873,9 +14579,255 @@
       "title": "",
       "topic": "global-tech",
       "date": "2026-12-22"
+    },
+    "a0736b0a58ec": {
+      "url": "https://arxiv.org/abs/2612.34533",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "66fe99df1964": {
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "5a827d30fa77": {
+      "url": "https://www.oschina.net/news/504470/mit-no-claude-license",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "5999967ccca1": {
+      "url": "https://www.oschina.net/news/504471",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "345b885ba6ad": {
+      "url": "https://arxiv.org/abs/2612.35337",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "cc97ea5786af": {
+      "url": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "4a7b5d46fc6c": {
+      "url": "https://www.oschina.net/news/504451",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "73cca45d5e54": {
+      "url": "https://arxiv.org/abs/2612.33911",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "5542c0b61237": {
+      "url": "https://www.oschina.net/news/504456",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "d0a88b1d3008": {
+      "url": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "d1ceb01dd90d": {
+      "url": "https://www.oschina.net/news/504432/anthropic-conjectures",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "f60addc43cae": {
+      "url": "https://arxiv.org/abs/2612.33934",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "18ffa3cb270f": {
+      "url": "https://www.oschina.net/news/504449/anthropic-claude-opus-5-6-and-sonnet-5-6",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-23"
+    },
+    "ea737eccfba7": {
+      "url": "https://dataconomy.com/2026/12/17/deepseek-releases-open-weight-ai-model-trained-on-huawei",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "4e50e88a78f8": {
+      "url": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "4d5e48ae8d83": {
+      "url": "https://felloai.com/best-chinese-ai-models",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "3cb14dff843d": {
+      "url": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "c40a3f201086": {
+      "url": "https://www.leiphone.com/category/industrynews/8qiyf3o3uvV8ol10.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "77aecf0e7d6b": {
+      "url": "https://www.ithome.com/1/046/051.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "b667c66f726e": {
+      "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "51357d7a878e": {
+      "url": "https://www.tmtpost.com/8249856.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "b18fee1fd84f": {
+      "url": "https://www.36kr.com/newsflashes/4124215423471881",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "916a29750bce": {
+      "url": "https://api-docs.deepseek.com/updates",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-23"
+    },
+    "86becd80236b": {
+      "url": "https://nnethercote.github.io/2026/12/22/how-to-speed-up-the-rust-compiler-in-december-2026.html",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "7b19c29b7b56": {
+      "url": "https://www.aikido.dev/blog/redis-github-accounts-compromised",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "51d2f18b1e15": {
+      "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "0fef17c32413": {
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "a0c01d06084a": {
+      "url": "https://www.oschina.net/news/504459/git-2-98",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "d7d67b86a273": {
+      "url": "https://www.oschina.net/news/504452/linux-mint-27-adrien",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "f4fa99c2801c": {
+      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "dd6598078f43": {
+      "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "524bca2640af": {
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "acbf7edb303b": {
+      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "a707af0fc7ec": {
+      "url": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "5569a1cd624a": {
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "79f86dab0621": {
+      "url": "https://aurorasilicon.org/",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "65ec40fcb742": {
+      "url": "https://github.com/anomalyco/blood",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "17b11acf3a57": {
+      "url": "https://lwn.net/Articles/1115634",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "12a18e46da84": {
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "92a0fe5c4aec": {
+      "url": "https://dev.to/louhmi_was_lost/git-298-speeds-up-pushes-into-huge-repositories-and-signals-git-30-bbe",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
+    },
+    "d884df65de22": {
+      "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-23"
     }
   },
-  "updated": "2026-12-22 11:08",
+  "updated": "2026-12-23 11:11",
   "file_hashes": {
     "china-tech/2026-05-20": "32f8dcbd60de16ca",
     "global-tech/2026-05-20": "c26133bf7aa7c02a",
@@ -15560,6 +15512,9 @@
     "global-tech/2026-12-21": "2db947273bdf0027",
     "ai-agent/2026-12-22": "fd1d077f72e5ed7d",
     "china-tech/2026-12-22": "ef0b8409d6afc2fe",
-    "global-tech/2026-12-22": "b12b60066ac1494f"
+    "global-tech/2026-12-22": "b12b60066ac1494f",
+    "ai-agent/2026-12-23": "de8af3cb01e80bcc",
+    "china-tech/2026-12-23": "fd199f95dcded996",
+    "global-tech/2026-12-23": "8bc775dc261314c4"
   }
 }
