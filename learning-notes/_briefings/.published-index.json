@@ -1,209 +1,5 @@
 {
   "items": {
-    "c9fc47b6170a": {
-      "url": "https://news.ycombinator.com/item?id=50222093",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "9d369539fa4b": {
-      "url": "https://news.ycombinator.com/item?id=50231486",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "e0a61f1b4ce7": {
-      "url": "https://www.oschina.net/news/503202",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "661e258dbb3d": {
-      "url": "https://twitter.com/chrislakin/status/2113358733548081528",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "7249b4e2e533": {
-      "url": "https://news.ycombinator.com/item?id=50237224",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "91b0e7d3432f": {
-      "url": "https://www.ithome.com/1/017/795.htm",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "e816699453b1": {
-      "url": "https://www.dbreunig.com/2026/10/24/the-state-of-context-engineering.html",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "d2109c0279d3": {
-      "url": "https://github.com/socrates6969/jukebox-os",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "a23f32a6aa37": {
-      "url": "https://www.langchain.com/blog/components-building-company-harness",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "250ce79fb8b3": {
-      "url": "https://www.ithome.com/1/017/723.htm",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "eb30e0041457": {
-      "url": "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "4b48e9254f8c": {
-      "url": "https://techcrunch.com/2026/10/24/all-the-ai-agents-that-can-live-in-your-text-messages",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "6b39cee0291e": {
-      "url": "https://www.oschina.net/news/503201",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "567bc564aa27": {
-      "url": "https://arxiv.org/abs/2512.19428",
-      "title": "",
-      "topic": "ai-agent",
-      "date": "2026-10-26"
-    },
-    "e36cc2311dc9": {
-      "url": "https://www.36kr.com/newsflashes/4042019163886723",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "a2fdf4a8c737": {
-      "url": "https://www.ithome.com/1/017/745.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "708378583d65": {
-      "url": "https://www.tmtpost.com/8181251.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "1530d4d642cf": {
-      "url": "https://www.ithome.com/1/017/760.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "b7e4ed601f7e": {
-      "url": "https://www.ithome.com/1/017/773.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "4c273d77fa08": {
-      "url": "https://www.oschina.net/news/503196",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "1e3e9eea4005": {
-      "url": "https://www.infoq.cn/article/9TSuUDxrUSGS26XTA2yB",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "87ac8c9fc62a": {
-      "url": "https://www.ithome.com/1/017/753.htm",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "630469bb9618": {
-      "url": "https://www.leiphone.com/category/industrynews/RRFr9U8GKWjNNxfH.html",
-      "title": "",
-      "topic": "china-tech",
-      "date": "2026-10-26"
-    },
-    "19250ae33b52": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1018217/reddit-opensource-ai-ban",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "66f363623cc6": {
-      "url": "https://www.infoq.cn/article/4647jBOxmf3Ut0i1aVbx",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "34c08e4ddee5": {
-      "url": "https://minimaxir.com/2026/10/cheap-llms",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "58ae3dfb70f5": {
-      "url": "https://www.oschina.net/news/503198",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "ec4100b5e401": {
-      "url": "https://www.theverge.com/column/1017983/google-ai-search-online-publishing",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "e4ca21c00b88": {
-      "url": "https://www.ifixit.com/News/119895/iphone-duo-teardown",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "0c58159611d9": {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1018187/pennsylvania-ai-deceptive-advertising-act",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "b7d9768ab27d": {
-      "url": "https://www.oschina.net/news/503215",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "6b0aac1f5344": {
-      "url": "https://www.theregister.com/systems/2026/10/22/ibm-ceo-says-open-weight-models-are-now-irresistibly-good-and-cheap-on-prem/5304640",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "ebbe88837b8e": {
-      "url": "https://huggingface.co/destined/hurston-1",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
-    "5cf25e0ccaec": {
-      "url": "https://www.theverge.com/tech/1018275/zen-browser-arc-replacement",
-      "title": "",
-      "topic": "global-tech",
-      "date": "2026-10-26"
-    },
     "c9a8ee6fa9fc": {
       "url": "https://arxiv.org/abs/2610.32322",
       "title": "",
@@ -15065,9 +14861,225 @@
       "title": "",
       "topic": "global-tech",
       "date": "2026-12-25"
+    },
+    "17621ef9e176": {
+      "url": "https://www.oschina.net/news/504550",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "2dc814c0b9df": {
+      "url": "https://arxiv.org/abs/2612.40277",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "b739e4f9b71e": {
+      "url": "https://arxiv.org/abs/2612.41397",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "0aa2d1dee2d4": {
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "bb128c726561": {
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "7e3a5a9b4576": {
+      "url": "https://arxiv.org/abs/2612.40302",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "d516d1971dd6": {
+      "url": "https://arxiv.org/abs/2612.40356",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "1945238ea6b2": {
+      "url": "https://www.infoq.cn/article/F05WfoPxYJfCPiIcBcHB",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "5004a8df01f7": {
+      "url": "https://arxiv.org/abs/2612.40789",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "cd5ba3632871": {
+      "url": "https://microsprite.com/",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "0ff44ccf974c": {
+      "url": "https://arxiv.org/abs/2612.40269",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "a42bf4b5742b": {
+      "url": "https://x.com/garrytan/status/2136219911873855935",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "a49fe10c338f": {
+      "url": "https://arxiv.org/abs/2612.40453",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "db745f79e51f": {
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "title": "",
+      "topic": "ai-agent",
+      "date": "2026-12-26"
+    },
+    "367d6f5dcdf4": {
+      "url": "https://www.ithome.com/1/047/748.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "5d65c4e5a60f": {
+      "url": "https://www.ithome.com/1/047/790.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "4f4a78c2b623": {
+      "url": "https://huggingface.co/PhaiModelLab/Phai-E1",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "94594d916c32": {
+      "url": "https://www.ithome.com/1/047/754.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "ac4c37966026": {
+      "url": "https://www.36kr.com/newsflashes/4127570968451846",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "de87152e73a7": {
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "a9d861bd8876": {
+      "url": "https://www.ithome.com/1/047/787.htm",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "4f50f975370c": {
+      "url": "https://www.tmtpost.com/8253215.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "16520d78444b": {
+      "url": "https://www.tmtpost.com/8252917.html",
+      "title": "",
+      "topic": "china-tech",
+      "date": "2026-12-26"
+    },
+    "6d486af0900c": {
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "13acd559f7bd": {
+      "url": "https://github.com/daedlock/hyperbox",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "46246292eaf3": {
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "b429dd026e02": {
+      "url": "https://www.36kr.com/newsflashes/4128359972431361",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "e82dd30bc35c": {
+      "url": "https://www.ithome.com/1/047/776.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "469c4f5c98c1": {
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "f2711f116333": {
+      "url": "https://freenet.org/about/news/freenet-1-0",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "5249816c3bee": {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "1a7445731e3a": {
+      "url": "https://www.ithome.com/1/047/798.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "68223b74ce52": {
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "1d76a8ab8a89": {
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "adc1deb401c9": {
+      "url": "https://www.ithome.com/1/047/778.htm",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
+    },
+    "5cbaee34fe6e": {
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "title": "",
+      "topic": "global-tech",
+      "date": "2026-12-26"
     }
   },
-  "updated": "2026-12-25 11:09",
+  "updated": "2026-12-26 11:15",
   "file_hashes": {
     "china-tech/2026-05-20": "32f8dcbd60de16ca",
     "global-tech/2026-05-20": "c26133bf7aa7c02a",
@@ -15761,6 +15773,9 @@
     "global-tech/2026-12-24": "c49ddbdbba46dcc1",
     "ai-agent/2026-12-25": "a62afdac7d096907",
     "china-tech/2026-12-25": "20d44ab82a200a91",
-    "global-tech/2026-12-25": "434f3f6971400d72"
+    "global-tech/2026-12-25": "434f3f6971400d72",
+    "ai-agent/2026-12-26": "f3c5e6ab964517f8",
+    "china-tech/2026-12-26": "d593575055710dd1",
+    "global-tech/2026-12-26": "5c04f9958f515262"
   }
 }
